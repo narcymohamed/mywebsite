@@ -1,0 +1,10 @@
+body{
+    background-image: url("../images/bbr2.jpg");
+    background-repeat: no-repeat;
+    background-position: center center; /* Optional: centers the image */
+    background-size: cover; 
+}
+/* 
+#links {
+text-align: center;
+} */
